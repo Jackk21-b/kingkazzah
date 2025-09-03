@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kazzah Official</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                    url('https://i.postimg.cc/jdn9nrG7/1001209685.png') no-repeat center center fixed;
+        background-size: cover;
+        color: #fff;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px 20px;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-weight: 600;
+        font-size: 3em;
+        text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    .play-music-btn {
+        display: block;
+        margin: 0 auto 30px auto;
+        padding: 12px 25px;
+        background-color: #1a73e8;
+        color: #fff;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 1em;
+        font-weight: 600;
+    }
+
+    .play-music-btn:hover {
+        background-color: #0c4ca3;
+    }
+
+    .product-card {
+        background-color: rgba(0,0,0,0.6);
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .product-card p {
+        margin-bottom: 10px;
+        font-size: 1.1em;
+        font-weight: 500;
+    }
+
+    .product-card a {
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: #1a73e8;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: background 0.3s;
+        font-weight: 600;
+    }
+
+    .product-card a:hover {
+        background-color: #0c4ca3;
+    }
+
+    .contact {
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    .contact a {
+        display: inline-block;
+        margin: 10px 15px;
+        padding: 12px 25px;
+        background-color: #1a73e8;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 10px;
+        transition: background 0.3s;
+    }
+
+    .contact a:hover {
+        background-color: #0c4ca3;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 40px;
+        font-size: 0.9em;
+        color: #ccc;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Kazzah Official</h1>
+
+    <!-- Tombol musik -->
+    <button class="play-music-btn" onclick="playMusic()">▶ Putar Musik</button>
+
+    <!-- Produk -->
+    <div class="product-card">
+        <p>1. Sewa bot group, harga mulai dari 10.000 sampai 70.000</p>
+        <a href="https://wa.me/6281532210923" target="_blank">Pesan Sekarang</a>
+    </div>
+    <div class="product-card">
+        <p>2. Panel bot WhatsApp, harga mulai dari 1.000 sampai 10.000</p>
+        <a href="https://wa.me/6281532210923" target="_blank">Pesan Sekarang</a>
+    </div>
+    <div class="product-card">
+        <p>3. Nokos WhatsApp, harga mulai dari 10.000 sampai 50.000</p>
+        <a href="https://wa.me/6281532210923" target="_blank">Pesan Sekarang</a>
+    </div>
+    <div class="product-card">
+        <p>4. Murhack dan Murban, harga mulai dari 15.000 sampai 30.000</p>
+        <a href="https://wa.me/6281532210923" target="_blank">Pesan Sekarang</a>
+    </div>
+    <div class="product-card">
+        <p>5. Layanan Instagram, harga mulai dari 1.000 sampai 100.000</p>
+        <a href="https://wa.me/6281532210923" target="_blank">Pesan Sekarang</a>
+    </div>
+    <div class="product-card">
+        <p>6. Layanan TikTok, harga mulai dari 1.000 sampai 100.000</p>
+        <a href="https://wa.me/6281532210923" target="_blank">Pesan Sekarang</a>
+    </div>
+    <div class="product-card">
+        <p>7. Layanan saluran WhatsApp, harga mulai dari 5.000 sampai 150.000</p>
+        <a href="https://wa.me/6281532210923" target="_blank">Pesan Sekarang</a>
+    </div>
+    <div class="product-card">
+        <p>8. Aplikasi sadap, harga mulai dari 65.000 sampai 70.000</p>
+        <a href="https://wa.me/6281532210923" target="_blank">Pesan Sekarang</a>
+    </div>
+    <div class="product-card">
+        <p>9. Join partner store biasa & pribadi, harga mulai dari 75.000 sampai 100.000</p>
+        <a href="https://wa.me/6281532210923" target="_blank">Pesan Sekarang</a>
+    </div>
+
+    <div class="contact">
+        <a href="https://www.tiktok.com/@jackkk1408?_t=ZS-8zPCsg2via7&_r=1" target="_blank">TikTok</a>
+    </div>
+
+    <footer>
+        &copy; 2025 Kazzah Official
+    </footer>
+</div>
+
+<!-- Musik -->
+<audio id="musik" loop>
+    <source src="https://www.dropbox.com/scl/fi/x2lkflmneautzyqj0nfku/Surat-Cinta-Untuk-Starla-Edit-_215324499.mp3?rlkey=qr8z6yj9qoszpidp0xvskpub0&st=4enswdpx&raw=1" type="audio/mpeg">
+</audio>
+
+<script>
+    const audio = document.getElementById('musik');
+    function playMusic() {
+        audio.play();
+    }
+</script>
+
+</body>
+  </html>
